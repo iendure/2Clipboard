@@ -20,7 +20,7 @@ Built for developers, LLM prompting workflows, engineering logs,
 zettelkasten and shortcut daemons (`sxhkd`, `xbindkeys`,
 `xfce4-keyboard-settings`, `i3`, `sway`, `hyprland`, `dwm`).
 
-![ENDURE 2Clipboard Project](https://github.com/iendure/2clipboard/blob/main/2clipboard.jpg?raw=true)
+![ENDURE 2Clipboard Project](https://github.com/iendure/2clipboard/blob/main/og-image.jpg?raw=true)
 
 ---
 

@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://2clipboard.endure.digital/" title="2Clipboard — Universal clipboard utility for Linux">
-    <img src="assets/ENDURE__logo__dark_Built_to_last.svg" alt="ENDURE — Built to last · 2Clipboard" title="ENDURE — Built to last" width="380">
-  </a>
-</p>
+<p align="center"><a href="https://endure.digital/" title="ENDURE Digital Web Portal"><img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE Digital" width="240" /></a></p>
 
 # 2Clipboard
 
@@ -24,10 +20,7 @@ Built for developers, LLM prompting workflows, engineering logs,
 zettelkasten and shortcut daemons (`sxhkd`, `xbindkeys`,
 `xfce4-keyboard-settings`, `i3`, `sway`, `hyprland`, `dwm`).
 
-<p align="center">
-  <strong>Official site → <a href="https://2clipboard.endure.digital/">2clipboard.endure.digital</a></strong><br>
-  <sub>Docs, guides, and the full command reference, by <a href="https://endure.digital/">ENDURE</a>.</sub>
-</p>
+![ENDURE 2Clipboard Project](https://github.com/iendure/2clipboard/blob/main/2clipboard.jpg?raw=true)
 
 ---
 

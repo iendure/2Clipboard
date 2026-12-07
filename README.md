@@ -953,9 +953,7 @@ endure · built to last
 
 ## Part of ENDURE
 
-<p align="center">
-  <img src="assets/ENDURE__logo__dark_Built_to_last.svg" alt="ENDURE — Built to last" width="220">
-</p>
+<p align="center"><a href="https://endure.digital/" title="ENDURE Digital Web Portal"><img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE Digital" width="240" /></a></p>
 
 **2Clipboard is built and maintained by [ENDURE](https://endure.digital/)**,
 a house of focused, durable tools. Discover the full catalogue at
